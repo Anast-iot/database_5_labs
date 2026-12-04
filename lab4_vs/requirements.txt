@@ -1,0 +1,5 @@
+Flask
+Flask-SQLAlchemy
+PyMySQL
+PyYAML>=6.0.2
+cryptography
